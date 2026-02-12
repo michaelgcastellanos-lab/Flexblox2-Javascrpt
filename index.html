@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <style>
+      .row > div{
+        min-height:100px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        transition: background-color 0.5s ease;
+        cursor:pointer;
+      }
+      .uno{background:#ff6b6b;}
+      .dos{background:#feca57;}
+      .tres{background:#48dbfb;}
+      .cuatro{background:#1dd1a1;}
+      .cinco{background:#5f27cd;}
+      .seis{background:#ee5253;}
+      .siete{background:#0abde3;}
+      .ocho{background:#10ac84;}
+      .nueve{background:#341f97;}
+      .diez{background:#ff9f43;}
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+        <div class="row">
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-12 col-xxl-12 uno">
+                <h2 class="text-white">1</h2>
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-4 col-xxl-4 dos">
+                <h2 class="text-white">2</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 tres">
+                <h2 class="text-white">3</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cuatro">
+                <h2 class="text-white">4</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cinco">
+                <h2 class="text-white">5</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 seis">
+                <h2 class="text-white">6</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 siete">
+                <h2 class="text-white">7</h2>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-12 col-xxl-12 ocho">
+                <h2 class="text-white">8</h2>
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 nueve">
+                <h2 class="text-white">9</h2>
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 diez">
+                <h2 class="text-white">10</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script para cambiar color al hacer clic -->
+    <script>
+      const cuadros = document.querySelectorAll('.row > div');
+
+      cuadros.forEach(cuadro => {
+        cuadro.addEventListener('click', () => {
+          const color = "#" + Math.floor(Math.random()*16777215).toString(16);
+          cuadro.style.backgroundColor = color;
+        });
+      });
+    </script>
+
+  </body>
+</html>
